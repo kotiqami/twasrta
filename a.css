@@ -1,0 +1,50 @@
+ul li{
+    list-style-type: none;
+    float: left; 
+    margin: 15px;
+    color: white;
+}
+
+.top{
+    background-image: linear-gradient(to right, hsl(355, 100%, 74%), hsl(356, 100%, 66%));
+    height: 800px;
+    position: relative;
+    bottom: 150px;
+    border-radius: 50px;
+}
+
+.signup{
+    width: 125px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    color: hsl(356, 100%, 66%);
+}
+
+.learn{
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 20px;
+    height: 40px;
+    width: 125px;
+}
+
+.future{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    margin-left: 250px;
+}
+
+.art{
+    width: 100%;
+    background: linear-gradient(to right, hsl(237, 17%, 21%), hsl(237, 23%, 31%));
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    border-radius: 50px;
+    align-items: center;
+}
